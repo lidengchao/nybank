@@ -12,3 +12,7 @@ docs/
 
 # Dotenv file
 .env
+# 忽略 keystore 文件夹
+/keystore/
+/keys/
+
